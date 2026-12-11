@@ -5,3 +5,4 @@ __pycache__/
 .superpowers/
 .zig-cache/
 zig-out/
+/.isymcp-duet
